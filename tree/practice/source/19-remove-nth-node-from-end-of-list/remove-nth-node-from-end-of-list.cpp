@@ -6,10 +6,13 @@ public:
             return head;
         }
         if(n==count(head)){
-            ListNode* removed=head;
-            head=head->next;
-            delete removed;
-            return head;
+            // ListNode* removed=head;
+            // head=head->next;
+            ListNode* newhead = head->next;
+            head->next=NULL;
+            return newhead;
+            // delete removed;
+            // return head;
         }
         int i=0;
         ListNode* temp=head;
